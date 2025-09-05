@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Dipika - Software Developer</title>
+  <title>Hi,I am Dipika - Software Developer</title>
   <style>
     /* Reset */
     * {
@@ -11,6 +11,7 @@
       padding: 0;
       box-sizing: border-box;
       font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+      scroll-behavior: smooth;
     }
 
     body {
@@ -19,85 +20,141 @@
       line-height: 1.6;
     }
 
+    /* Hero Section */
     header {
-      background: #4a90e2;
+      background: linear-gradient(135deg, #4a90e2, #67b26f);
       color: white;
-      padding: 3rem 1rem;
+      padding: 5rem 1rem;
       text-align: center;
+      position: relative;
     }
 
     header h1 {
-      font-size: 3rem;
-      margin-bottom: 0.5rem;
+      font-size: 3.5rem;
+      margin-bottom: 1rem;
+      animation: fadeInDown 1s ease-out;
     }
 
     header p {
-      font-size: 1.2rem;
+      font-size: 1.3rem;
       opacity: 0.9;
+      animation: fadeInUp 1.2s ease-out;
     }
 
+    /* Navigation */
     nav {
       display: flex;
       justify-content: center;
-      gap: 2rem;
-      background: #ffffff;
+      flex-wrap: wrap;
+      gap: 1.5rem;
+      background: #92bed8;
       padding: 1rem;
-      box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+      box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+      position: sticky;
+      top: 0;
+      z-index: 1000;
     }
 
     nav a {
       text-decoration: none;
       color: #4a90e2;
       font-weight: 600;
-      transition: color 0.3s;
+      transition: 0.3s;
+      padding: 0.5rem 1rem;
+      border-radius: 6px;
     }
 
     nav a:hover {
-      color: #2c3e50;
+      background: #4a90e2;
+      color: #fff;
     }
 
+    /* Sections */
     section {
-      max-width: 900px;
+      max-width: 1000px;
       margin: 3rem auto;
       padding: 0 1rem;
+      animation: fadeIn 1.5s ease;
     }
 
     section h2 {
       font-size: 2rem;
-      color: #4a90e2;
+      color: #2b5c95;
       margin-bottom: 1rem;
+      text-align: center;
     }
 
     .card {
       background: #ffffff;
       padding: 1.5rem;
-      margin-bottom: 1.5rem;
-      border-radius: 10px;
-      box-shadow: 0 4px 6px rgba(0,0,0,0.05);
+      margin: 1rem 0;
+      border-radius: 12px;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+      transition: transform 0.3s ease;
+    }
+
+    .card:hover {
+      transform: translateY(-5px);
+    }
+
+    /* Contact Buttons */
+    .btn {
+      display: inline-block;
+      padding: 0.7rem 1.5rem;
+      background: #adc8e7;
+      color: #fff;
+      border-radius: 8px;
+      text-decoration: none;
+      margin: 0.5rem 0;
+      transition: 0.3s;
+    }
+
+    .btn:hover {
+      background: #357ABD;
     }
 
     footer {
-      background: #4a90e2;
+      background: #80afe4;
       color: white;
       text-align: center;
-      padding: 1.5rem;
-      margin-top: 2rem;
-    }
-
-    footer p {
-      margin: 0.3rem 0;
+      padding: 2rem 1rem;
+      margin-top: 3rem;
     }
 
     footer a {
       color: #ffe082;
       text-decoration: none;
     }
+
+    /* Animations */
+    @keyframes fadeIn {
+      from {opacity: 0;}
+      to {opacity: 1;}
+    }
+    @keyframes fadeInDown {
+      from {opacity: 0; transform: translateY(-20px);}
+      to {opacity: 1; transform: translateY(0);}
+    }
+    @keyframes fadeInUp {
+      from {opacity: 0; transform: translateY(20px);}
+      to {opacity: 1; transform: translateY(0);}
+    }
+
+    /* Responsive */
+    @media (max-width: 768px) {
+      header h1 {
+        font-size: 2.5rem;
+      }
+      header p {
+        font-size: 1rem;
+      }
+    }
   </style>
 </head>
 <body>
 
   <header>
-    <h1>Dipika</h1>
+    <h1>Hi, I am Dipika</h1>
     <p>Software Developer | Problem Solver | Tech Enthusiast</p>
   </header>
 
@@ -141,16 +198,16 @@
 
   <section id="contact">
     <h2>Contact</h2>
-    <div class="card">
-      <p>📧 Email: <a href="mailto:dipika@example.com">dipika@example.com</a></p>
-      <p>💼 LinkedIn: <a href="#">linkedin.com/in/dipika</a></p>
-      <p>🐙 GitHub: <a href="#">github.com/dipika</a></p>
+    <div class="card" style="text-align:center;">
+      <p>📧 Email: <a class="btn" href="mailto:dipika@example.com">Send Email</a></p>
+      <p>💼 LinkedIn: <a class="btn" href="#">LinkedIn Profile</a></p>
+      <p>🐙 GitHub: <a class="btn" href="#">GitHub Profile</a></p>
     </div>
   </section>
 
   <footer>
     <p>© 2025 Dipika. All Rights Reserved.</p>
-    <p>Made with ❤️ using HTML & CSS.</p>
+  
   </footer>
 
 </body>
